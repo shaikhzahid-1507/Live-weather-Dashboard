@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment / API keys
+.env
+.env.*
+
+# Power BI temporary/cache files
+*.pbit
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
